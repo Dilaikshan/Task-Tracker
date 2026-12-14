@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Personal task data
+tasks.json
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+
+# Editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
